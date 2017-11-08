@@ -4,3 +4,4 @@ This is a temporary placeholder for a real content once we have enough time on o
 For now, the following sections are complete:
 
 * [New Alliance & Embassy Mechanics](https://github.com/Shadowss/TravianZ/wiki/New-Alliance-&-Embassy-Mechanics)
+* [Known Bugs](https://github.com/Shadowss/TravianZ/wiki/Known-Bugs)
