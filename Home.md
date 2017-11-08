@@ -4,4 +4,5 @@ This is a temporary placeholder for a real content once we have enough time on o
 For now, the following sections are complete:
 
 * [New Alliance & Embassy Mechanics](https://github.com/Shadowss/TravianZ/wiki/New-Alliance-&-Embassy-Mechanics)
+* [In-game Message Notifications](https://github.com/Shadowss/TravianZ/wiki/In-game-Message-Notifications)
 * [Known Bugs](https://github.com/Shadowss/TravianZ/wiki/Known-Bugs)
