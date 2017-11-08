@@ -1,1 +1,1 @@
-* crop consumption can be held at the same level at a certain speed using rapid page refreshes (see #253)
+* crop consumption can be held at the same level at a certain speed using rapid page refreshes (see [Issue #253](https://github.com/Shadowss/TravianZ/issues/253))
