@@ -1,5 +1,3 @@
-# New Alliance & Embassy Mechanics
-
 ## Introduction
 The Embassy and Alliance mechanics always felt a bit like cheating to me. Especially with the Embassy building having a given "capacity", which means only 3/6/9/12/... and up to 60 members could be in the alliance, depending on the level of your Embassy.
 
