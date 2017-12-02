@@ -1,5 +1,3 @@
-# Hero Mansion and the Presence of a Hero
-
 ## Introduction
 In the original T3.6, hero can be controlled from any village as long as you send them there as reinforcements. In this version, you actually need a Hero's Mansion to be standing before you can treat your hero as a Hero :)
 
